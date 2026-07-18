@@ -370,7 +370,7 @@ const STYLES = `
     width:100%;
   }
   .form-input::placeholder { color:var(--muted); }
-  .form-input:focus {
+  .form-input:focus {x
     border-color:rgba(217,119,6,.5);
     box-shadow:0 0 0 3px rgba(217,119,6,.1);
   }
@@ -1224,7 +1224,7 @@ const PackagesSection = ({ data, bundles, offers, product }) => {
   const handleSelect = (idx) => {
     setSelected(idx);
 
-      const pkg = packages[idx]; // ✅ FIX
+      const pkg = packages[idx]; 
 
     pushEvent("select_item", {
       ecommerce: {
