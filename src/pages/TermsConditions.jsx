@@ -67,7 +67,7 @@ const sections = [
     title: "Contact Information",
     icon: "◉",
     content: "For any questions regarding these Terms, please reach out to us directly:",
-    items: ["Business: Alpha Herb", "Phone: +254110771426", "Web: alphaherb.vercel.app"],
+    items: ["Business: Alpha Herb", "Phone: +254759643471", "Web: alphaherb.vercel.app"],
   },
 ];
 
