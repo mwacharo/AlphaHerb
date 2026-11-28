@@ -2,7 +2,9 @@ import React, { useEffect, useState, useRef, useCallback } from "react";
 import { useParams } from "react-router-dom";
 
 import { createOrder } from "../api/orders";
-import { FloatingWhatsApp } from 'react-floating-whatsapp';
+import FloatingWhatsApp from './floating-whatsapp';
+
+// import { FloatingWhatsApp } from 'react-floating-whatsapp';
 
 
 /* ─── GOOGLE FONTS ────────────────────────────────────────────── */
@@ -986,10 +988,9 @@ const HeroSection = ({ product, data }) => {
   return (
     <section className="hero">
       <FloatingWhatsApp
-        phoneNumber="254110771426"
+        phoneNumber="254759643471"
         accountName="AlphaHerb"
-        chatMessage="Hello 👋 How can we help you today?"
-        statusMessage="Typically replies within 3 minutes"
+        chatMessage="I am interested in your products."
       />
 
       <div className="hero-inner">

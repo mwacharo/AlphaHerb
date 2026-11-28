@@ -584,7 +584,7 @@ const App = () => {
             <FloatingWhatsApp
                 phoneNumber="254759643471"
                 accountName="AlphaHerb"
-                chatMessage="I am interested in your products. Kindly assist me?"
+                chatMessage="I am interested in your products.?"
             />
             <header className="bg-white shadow-md sticky top-0 z-50">
                 <div className="container mx-auto px-4">
