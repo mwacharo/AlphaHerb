@@ -581,10 +581,9 @@ const App = () => {
 
               {/* WhatsApp Floating Button */}
             <FloatingWhatsApp
-                phoneNumber="254110771426"
+                phoneNumber="254759643471"
                 accountName="AlphaHerb"
-                chatMessage="Hello 👋 How can we help you today?"
-                statusMessage="Typically replies within 3 minutes "
+                chatMessage="I am interested in your products. Kindly assist me?"
             />
             <header className="bg-white shadow-md sticky top-0 z-50">
                 <div className="container mx-auto px-4">
