@@ -318,6 +318,19 @@ const ProductsPage = () => {
   onClick={() => navigate(`/product/${product.slug || product.id}`)}
   className="cursor-pointer"
 >
+
+
+    <div className="absolute top-5 left-0 right-0 z-20 
+                    flex justify-center">
+        <div className="animate-bounce motion-reduce:animate-none
+                        bg-amber-600 text-white px-4 py-2 
+                        rounded-full shadow-lg flex items-center 
+                        gap-2 text-sm font-semibold
+                        group-hover:bg-amber-700">
+            <span className="text-xl">👆</span>
+            Click me to learn more
+        </div>
+    </div>
   <img
     src={imageUrl}
     alt={product.product_name}
