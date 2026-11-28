@@ -6,8 +6,9 @@ import { fetchVendorProducts } from "../api/products"; // ✅ from the api folde
 import { Link } from "react-router-dom";
 
 import { useNavigate } from 'react-router-dom';
+import FloatingWhatsApp from './floating-whatsapp';
 
-import { FloatingWhatsApp } from 'react-floating-whatsapp';
+// import { FloatingWhatsApp } from 'react-floating-whatsapp';
 
 // 
 // cart context

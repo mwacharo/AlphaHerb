@@ -63,3 +63,6 @@ const FloatingWhatsApp = ({
         </a>
     );
 };
+
+
+export default FloatingWhatsApp;
